@@ -1,0 +1,11 @@
+{
+  "appId": "com.deepspace.listener",
+  "appName": "Deep Space Listener",
+  "webDir": "www",
+  "backgroundColor": "#060d18",
+  "android": {
+    "backgroundColor": "#060d18",
+    "allowMixedContent": false,
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}
